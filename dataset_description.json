@@ -1,0 +1,27 @@
+{
+  "Name": "Long-COVID-fNIRS Data Processing and Model Analysis",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "Morales-Cervantes, Antony",
+    "Herrera, Victor",
+    "Zamora-Mendoza, Blanca Nohemí",
+    "Flores-Ramírez, Rogelio",
+    "Guevara, Edgar"
+  ],
+  "EthicsApprovals": [
+    "Ethics statement The studies were conducted on human participants who signed informed consent according to the Declaration of Helsinki (with registration number 77-21) at the Neurology Department of the Central Hospital \"Dr. (upstream_repo_description)"
+  ],
+  "ReferencesAndLinks": [
+    "https://zenodo.org/doi/10.5281/zenodo.13358021"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/doi/10.5281/zenodo.13358021",
+      "DOI": "doi:10.5281/zenodo.13358021"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
