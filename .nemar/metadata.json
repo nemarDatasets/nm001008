@@ -1,0 +1,76 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Morales-Cervantes, Antony": {
+      "orcid": "0000-0003-3669-2638"
+    },
+    "Herrera, Victor": {
+      "orcid": "0000-0003-1367-8622"
+    },
+    "Zamora-Mendoza, Blanca Nohemí": {
+      "orcid": "0000-0003-0093-7752"
+    },
+    "Flores-Ramírez, Rogelio": {
+      "orcid": "0000-0003-2263-6280"
+    },
+    "Guevara, Edgar": {
+      "orcid": "0000-0002-2313-2810"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13358021",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001008",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001008",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Long-COVID-fNIRS Data Processing and Model Analysis",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "19.38 MB (35 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset related to Long-COVID, released with data processing and model analysis resources. Data were collected from human participants at the Neurology Department of a central hospital with informed consent. The dataset was prepared for open release under a CC-BY-4.0 license.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Long COVID"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
+    },
+    {
+      "term": "COVID-19",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000086382"
+    },
+    {
+      "term": "BIDS"
+    }
+  ],
+  "source_hash": "42e3b67c9e01c3895f5a54fcaa4ec4e0541a99420c41aad0d68b82bb38d60885"
+}
