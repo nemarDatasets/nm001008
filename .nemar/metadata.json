@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Long-COVID-fNIRS Data Processing and Model Analysis",
-  "description": "A derivative fNIRS dataset of averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 17 participants in a Long-COVID study, converted to SNIRF with BIDS sidecars. Each file holds one participant's averaged response for one condition, sampled at 25 Hz over 27.04 s. The data derive from a Zenodo record whose authors preprocessed the data to remove noise and artifacts; no further processing was applied during conversion.",
+  "description": "A derivative fNIRS dataset of averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 17 participants in a long-COVID study. Data were recorded at a neurology department in Mexico. They are converted to SNIRF with BIDS sidecars from the processed export of the original Zenodo release. The files contain epoched averaged responses of about 27 s sampled at 25 Hz rather than raw continuous recordings.",
+  "methods_description": "The original authors preprocessed the fNIRS data to remove noise and artifacts and then averaged the haemodynamic responses. Each file holds one participant's averaged response for one condition, starting 2 s before stimulus onset. The conversion to SNIRF was format-only, with no additional filtering, averaging, baseline correction or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,21 +28,16 @@
       "term": "fNIRS"
     },
     {
-      "term": "Long COVID"
+      "term": "long COVID"
     },
     {
       "term": "haemodynamic response"
     },
     {
-      "term": "functional near-infrared spectroscopy"
+      "term": "hemoglobin"
     },
     {
       "term": "SNIRF"
-    },
-    {
-      "term": "COVID-19",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000086382"
     }
   ],
   "related_identifiers": [
@@ -75,6 +71,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "Participants gave informed consent and were studied at the Neurology Department of the Central Hospital 'Dr. Ignacio Morones Prieto' in Mexico between October 2021 and October 2022. The original authors preprocessed the fNIRS data to remove noise and artifacts and provided averaged haemodynamic responses. Conversion to SNIRF (processed data type 99999) involved no filtering, averaging, baseline correction or rescaling.",
-  "source_hash": "bfc75ab4bffe3ee6fd13c0516df72a5e3e5cd99e725d48aee48af04e881cd7be"
+  "source_hash": "f6034ef772bb6627c51305eceee86d261f2294338050f9d60736629fe83f1d6b"
 }
