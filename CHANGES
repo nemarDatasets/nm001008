@@ -1,2 +1,5 @@
+1.1.0 2026-11-28
+  - Relabelled as a derivative dataset (DatasetType: derivative, GeneratedBy added): the files are averaged responses computed by the original authors, not raw continuous recordings. Sidecars changed from RecordingType continuous to epoched; README rewritten to describe the processing in the source's words. No data file was changed.
+  - EthicsApprovals: restored the full sentence from the source (the earlier text was cut at an abbreviation).
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).

@@ -1,13 +1,25 @@
 # Long-COVID-fNIRS Data Processing and Model Analysis
 
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
+## What this dataset is
+This is a DERIVATIVE dataset. It does not contain raw continuous fNIRS recordings. Each `*_nirs.snirf` file holds
+the averaged haemodynamic response (HRF columns of the authors' `patient_<n>_data.tsv`, starting 2 s before stimulus onset) of one participant for one condition.
 
-## Source & Attribution
+The Zenodo record says: "The data were preprocessed to remove noise and artifacts, and then statistical features were extracted from the fNIRS time series data." The upstream folder is named `Long_COVID_fNIRS_Raw_Data`, but its TSV files hold HRF (averaged response) columns, not continuous recordings.
 
-- **Source URL:** https://zenodo.org/doi/10.5281/zenodo.13358021
-- **Source DOI:** 10.5281/zenodo.13358021
-- **License:** CC-BY-4.0
+The source record offers only these processed responses; the raw continuous recordings are not part of it.
 
-## Ethics Approval
+## Contents
+- 17 participants, 34 files. Task labels (files): nirs (34).
+- Each file is one averaged response of 27.04 s sampled at 25 Hz: HbO, HbR and HbT concentration changes per source-detector channel (channels.tsv labels the unit M, mol/L; the source export does not state a unit and values are of order 1e-6).
+- Sidecars declare `RecordingType: epoched` with `EpochLength` equal to the length of the averaged response; the
+  events file marks the stimulus onset inside the averaged window as stored in the source.
 
-> Ethics statement The studies were conducted on human participants who signed informed consent according to the Declaration of Helsinki (with registration number 77-21) at the Neurology Department of the Central Hospital "Dr. (upstream_repo_description)
+## Conversion done for NEMAR
+Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling.
+
+## Source and licence
+- Source record: https://zenodo.org/doi/10.5281/zenodo.13358021 (doi:10.5281/zenodo.13358021), licence CC-BY-4.0.
+- Record creators: Morales-Cervantes, Antony; Herrera, Victor; Zamora-Mendoza, Blanca Nohemí; Flores-Ramírez, Rogelio; Guevara, Edgar.
+
+## Ethics
+Ethics statement The studies were conducted on human participants who signed informed consent according to the Declaration of Helsinki (with registration number 77-21) at the Neurology Department of the Central Hospital "Dr. Ignacio Morones Prieto" in Mexico from October 2021 to October 2022. (description of the upstream Zenodo record, doi:10.5281/zenodo.13358021)

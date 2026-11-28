@@ -1,9 +1,9 @@
 {
   "Name": "Long-COVID-fNIRS Data Processing and Model Analysis",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "1.0.0",
+  "Version": "1.1.0",
   "Authors": [
     "Morales-Cervantes, Antony",
     "Herrera, Victor",
@@ -12,7 +12,7 @@
     "Guevara, Edgar"
   ],
   "EthicsApprovals": [
-    "Ethics statement The studies were conducted on human participants who signed informed consent according to the Declaration of Helsinki (with registration number 77-21) at the Neurology Department of the Central Hospital \"Dr. (upstream_repo_description)"
+    "Ethics statement The studies were conducted on human participants who signed informed consent according to the Declaration of Helsinki (with registration number 77-21) at the Neurology Department of the Central Hospital \"Dr. Ignacio Morones Prieto\" in Mexico from October 2021 to October 2022. (description of the upstream Zenodo record, doi:10.5281/zenodo.13358021)"
   ],
   "ReferencesAndLinks": [
     "https://zenodo.org/doi/10.5281/zenodo.13358021"
@@ -23,5 +23,15 @@
       "DOI": "doi:10.5281/zenodo.13358021"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Original authors' processing",
+      "Description": "Averaged haemodynamic responses (HRF columns) provided by the original authors; \"The data were preprocessed to remove noise and artifacts\" (Zenodo record 13358021)."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
+    }
+  ]
 }
