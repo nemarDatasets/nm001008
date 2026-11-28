@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Long-COVID-fNIRS Data Processing and Model Analysis",
+  "description": "A derivative fNIRS dataset of averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 17 participants in a Long-COVID study, converted to SNIRF with BIDS sidecars. Each file holds one participant's averaged response for one condition, sampled at 25 Hz over 27.04 s. The data derive from a Zenodo record whose authors preprocessed the data to remove noise and artifacts; no further processing was applied during conversion.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Morales-Cervantes, Antony": {
       "orcid": "0000-0003-3669-2638"
@@ -18,6 +22,28 @@
       "orcid": "0000-0002-2313-2810"
     }
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Long COVID"
+    },
+    {
+      "term": "haemodynamic response"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "SNIRF"
+    },
+    {
+      "term": "COVID-19",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000086382"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.13358021",
@@ -35,14 +61,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Long-COVID-fNIRS Data Processing and Model Analysis",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "19.38 MB (35 files)"
   ],
@@ -52,25 +75,6 @@
     ".tsv",
     ".yml"
   ],
-  "description": "A BIDS-formatted functional near-infrared spectroscopy (fNIRS) dataset related to Long-COVID, released with data processing and model analysis resources. Data were collected from human participants at the Neurology Department of a central hospital with informed consent. The dataset was prepared for open release under a CC-BY-4.0 license.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Long COVID"
-    },
-    {
-      "term": "Near-infrared spectroscopy"
-    },
-    {
-      "term": "COVID-19",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000086382"
-    },
-    {
-      "term": "BIDS"
-    }
-  ],
-  "source_hash": "42e3b67c9e01c3895f5a54fcaa4ec4e0541a99420c41aad0d68b82bb38d60885"
+  "methods_description": "Participants gave informed consent and were studied at the Neurology Department of the Central Hospital 'Dr. Ignacio Morones Prieto' in Mexico between October 2021 and October 2022. The original authors preprocessed the fNIRS data to remove noise and artifacts and provided averaged haemodynamic responses. Conversion to SNIRF (processed data type 99999) involved no filtering, averaging, baseline correction or rescaling.",
+  "source_hash": "bfc75ab4bffe3ee6fd13c0516df72a5e3e5cd99e725d48aee48af04e881cd7be"
 }
