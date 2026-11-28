@@ -7,5 +7,6 @@
   "RecordingDuration": 27.04,
   "RecordingType": "epoched",
   "MiscChannelCount": 22,
-  "EpochLength": 27.04
+  "EpochLength": 27.04,
+  "SNIRFContainerNotes": "/nirs/probe/wavelengths holds [0, 0]. The source does not state the wavelengths. The two zeros are a placeholder, not acquisition values; they are present only because some readers (for example mne.io.read_raw_snirf) require the field before they open a file of concentrations. HbO and HbR are in /nirs/data1, ordered by source-detector pair. HbT is in a second data block of the same file (/nirs/data2) with the same time vector, because MNE-Python has no channel type for it and reads /nirs/data1 only. No value was changed. Optode positions are not given by the source and are stored as NaN in the SNIRF probe."
 }

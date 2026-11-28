@@ -1,3 +1,8 @@
+1.1.1 2026-11-28
+  - SNIRF files: probe/wavelengths set to the placeholder [0, 0] (the source states no wavelengths) so that readers which require the field can open the files.
+  - SNIRF files: HbO/HbR kept in /nirs/data1 ordered by source-detector pair; HbT moved unchanged to /nirs/data2. channels.tsv rows follow the same order.
+  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
+  - No data value was changed; README and *_nirs.json sidecars document the above.
 1.1.0 2026-11-28
   - Relabelled as a derivative dataset (DatasetType: derivative, GeneratedBy added): the files are averaged responses computed by the original authors, not raw continuous recordings. Sidecars changed from RecordingType continuous to epoched; README rewritten to describe the processing in the source's words. No data file was changed.
   - EthicsApprovals: restored the full sentence from the source (the earlier text was cut at an abbreviation).
