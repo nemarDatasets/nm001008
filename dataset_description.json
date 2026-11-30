@@ -33,5 +33,6 @@
       "Name": "nemar-digestion-framework",
       "Description": "Format conversion only: the authors' processed export was written to SNIRF (processed data type 99999) with BIDS sidecars. No filtering, averaging, baseline correction or rescaling."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001008"
 }
