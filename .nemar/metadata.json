@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Long-COVID-fNIRS Data Processing and Model Analysis",
-  "description": "A derivative fNIRS dataset of averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 17 participants in a long-COVID study. Data were recorded at a neurology department in Mexico. They are converted to SNIRF with BIDS sidecars from the processed export of the original Zenodo release. The files contain epoched averaged responses of about 27 s sampled at 25 Hz rather than raw continuous recordings.",
-  "methods_description": "The original authors preprocessed the fNIRS data to remove noise and artifacts and then averaged the haemodynamic responses. Each file holds one participant's averaged response for one condition, starting 2 s before stimulus onset. The conversion to SNIRF was format-only, with no additional filtering, averaging, baseline correction or rescaling.",
+  "description": "A derivative fNIRS dataset of averaged haemodynamic responses (HbO, HbR and HbT concentration changes) from 17 participants in a long-COVID study, converted to SNIRF with BIDS sidecars. Each file holds one participant's averaged response for one condition, sampled at 25 Hz over 27.04 s. The data derive from an upstream Zenodo record, and the raw continuous recordings are not included.",
+  "methods_description": "Averaged haemodynamic response columns from the original authors' preprocessed export (noise and artifact removal) were converted to SNIRF (processed data type 99999) with BIDS sidecars. No additional filtering, averaging, baseline correction or rescaling was applied. Participants were recruited at the Neurology Department of the Central Hospital Dr. Ignacio Morones Prieto in Mexico between October 2021 and October 2022.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -34,10 +34,15 @@
       "term": "haemodynamic response"
     },
     {
-      "term": "hemoglobin"
+      "term": "hemoglobin concentration"
     },
     {
       "term": "SNIRF"
+    },
+    {
+      "term": "COVID-19",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000086382"
     }
   ],
   "related_identifiers": [
@@ -63,13 +68,14 @@
     "nirs"
   ],
   "sizes": [
-    "19.38 MB (35 files)"
+    "36.15 MB (69 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "f6034ef772bb6627c51305eceee86d261f2294338050f9d60736629fe83f1d6b"
+  "source_hash": "a86a3c13f728fc31fa0d19d82f6cd62f7703739ce00f12da993689c8f387ddc2"
 }
